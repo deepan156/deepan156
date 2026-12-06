@@ -1,14 +1,15 @@
 
+<!-- ================================================= -->
+<!-- DEEPAN V | PROFESSIONAL GITHUB PROFILE            -->
+<!-- ================================================= -->
+
 <div align="center">
 
-<!-- PROFILE BANNER -->
 <img
   src="https://raw.githubusercontent.com/deepan156/deepan156/main/github-banner.png"
   width="100%"
   alt="Deepan V Professional GitHub Banner"
 />
-
-<br/>
 
 <h2>Building Intelligent Solutions Through Code</h2>
 
@@ -18,83 +19,202 @@ Full-Stack Developer |
 AI/ML Enthusiast
 </p>
 
-<a href="https://deepan156.github.io/DEEPAN-PROTFOLIO/">
-  <img src="https://img.shields.io/badge/Portfolio-Visit-8DB9F0?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/deepan-v-tech/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-E9E8F8?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
+<a href="mailto:deepan152006@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-8DB9F0?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
 <a href="https://github.com/deepan156">
-  <img src="https://img.shields.io/badge/GitHub-Follow-F5B69E?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-Follow-E9E8F8?style=for-the-badge&logo=github&logoColor=black"/>
 </a>
+<a href="https://www.linkedin.com/in/deepan-v-tech/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-F5B69E?style=for-the-badge&logo=linkedin&logoColor=black"/>
+</a>
+
+<br/>
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👋 Professional Summary
 
-Hi, I'm **Deepan V**, an **Artificial Intelligence and Data Science student** interested in building useful software and intelligent applications.
+B.Tech student in **Artificial Intelligence and Data Science** with hands-on experience in developing responsive web applications using HTML, CSS, JavaScript and React.js.
 
-- 💻 Interested in **Full Stack Development** and building end-to-end web applications.
-- 🤖 Exploring **Machine Learning, Deep Learning, and Computer Vision**.
-- 🧩 Enjoy turning ideas into practical projects and learning by building.
-- 🌱 Continuously improving my programming, problem-solving, and development skills.
-- 🎯 Focused on writing maintainable code and creating meaningful user experiences.
+Experienced in contributing to an AI-powered photo-editing application and building academic projects in machine learning, deep learning and application development.
+
+**Career Goal:** Seeking a Full Stack Developer opportunity.
 
 ---
 
-<!-- TECHNICAL SKILLS - FULLY CENTER ALIGNED -->
+<!-- TECHNICAL SKILLS -->
 
 <h2 align="center">🛠️ Technical Skills</h2>
+
+<h3 align="center">Web Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,tailwind" alt="Web Development Skills"/>
+</p>
 
 <h3 align="center">Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js" alt="Java, Python, JavaScript"/>
+  <img src="https://skillicons.dev/icons?i=java,python" alt="Java and Python"/>
 </p>
 
-<h3 align="center">Frontend Development</h3>
+<h3 align="center">Backend & Database</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind" alt="HTML, CSS, React, Tailwind CSS"/>
+  <img src="https://skillicons.dev/icons?i=firebase,mongodb" alt="Firebase and MongoDB"/>
 </p>
 
-<h3 align="center">Backend Development & Databases</h3>
+<h3 align="center">Productivity Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql" alt="Node.js, Express, MongoDB, MySQL"/>
+  <img src="https://img.shields.io/badge/MS%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MS%20Office-D83B01?style=for-the-badge&logo=microsoftoffice&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MS%20PowerPoint-B7472A?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white"/>
 </p>
 
-<h3 align="center">AI, Machine Learning & Computer Vision</h3>
+<h3 align="center">Design Tools</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" alt="TensorFlow and OpenCV"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/Machine%20Learning-Exploring-8DB9F0?style=flat-square" alt="Machine Learning"/>
-  <img src="https://img.shields.io/badge/Streamlit-Application%20Development-F5B69E?style=flat-square&logo=streamlit&logoColor=black" alt="Streamlit"/>
-</p>
-
-<h3 align="center">Tools & Version Control</h3>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/>
+  <img src="https://skillicons.dev/icons?i=canva" alt="Canva"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+## 💼 Experience
 
-Here are selected projects from my public repositories. Open each repository to explore its implementation and details.
+### Full Stack Development Intern
 
-| Project | Overview | Technologies / Focus |
-|---|---|---|
-| [🧠 Brain Tumor Diagnosis Assistant](https://github.com/deepan156/Brain-Tumor-Diagnosis) | An AI-assisted brain tumor analysis project exploring deep-learning models and explainable AI techniques for medical image analysis. | Python · TensorFlow/Keras · EfficientNetV2-S · DenseNet-201 · Vision Transformer · Streamlit |
-| [🔥 Forest Fire Prediction](https://github.com/deepan156/Forest-Fire-Prediction) | A machine-learning project that uses environmental and weather-related data to estimate forest-fire risk. | Python · Machine Learning · Scikit-learn · Data Analysis |
-| [💰 Expense Tracker](https://github.com/deepan156/Expense-Tracker) | A project for recording expenses and organising personal spending information. | JavaScript |
-| [📊 Student Mark Prediction](https://github.com/deepan156/Student-mark-Prediction) | A prediction project focused on analysing student-related data and estimating academic marks. | Java |
-| [🧪 RagaAI Catalyst](https://github.com/deepan156/RagaAI-Catalyst) | A fork of the RagaAI Catalyst project, an agent/LLM observability and evaluation framework. | Python · AI Observability |
-| [🌐 Personal Portfolio](https://github.com/deepan156/DEEPAN-PROTFOLIO) | My personal portfolio website showcasing my profile and work. | HTML · CSS · JavaScript |
+**CopterCode | Chennai | June – July 2026**
+
+- Contributed to developing an AI-powered photo-editing web application using HTML, CSS, JavaScript and React.js.
+- Developed responsive UI components and integrated AI-based image-processing features.
+- Worked with Firebase and MongoDB for backend integration, resolved UI issues and improved application performance.
+- Collaborated with the development team to implement, test and refine application features.
+
+### Media Team Member
+
+**CopterCode | Chennai**
+
+- Captured and edited photographs and videos for company branding and promotional content.
+- Designed digital marketing materials to strengthen the company's online presence and enhance brand visibility.
+
+---
+
+## 🚀 Projects
+
+### 🔥 Forest Fire Prediction | Machine Learning
+
+- Developed a model to forecast forest-fire risk using weather and satellite data.
+- Explored Linear Regression, Decision Tree, Random Forest and Neural Network techniques.
+
+**Technologies:**
+
+`Python` `Machine Learning` `Scikit-learn` `NumPy` `Pandas` `Matplotlib`
+
+---
+
+### 🧠 Brain Tumor Analysis | Deep Learning
+
+- Developed an AI-based brain tumor detection system using EfficientNet, DenseNet and Vision Transformer (ViT) with a soft-voting ensemble approach.
+- Integrated Grad-CAM for visual explainability and an entropy-based safety mechanism to improve prediction reliability and assist MRI-based tumor analysis.
+
+**Technologies:**
+
+`Python` `Deep Learning` `TensorFlow` `PyTorch` `EfficientNet` `DenseNet-201` `Vision Transformer` `Grad-CAM` `NumPy` `Pandas` `FAISS` `RAG`
+
+---
+
+### 💰 Expense Tracker | Java Application
+
+- Developed an expense analysis system to track spending patterns and analyze financial data.
+- Implemented features to support budgeting, expense management and financial planning.
+
+**Technologies:**
+
+`Java` `Object-Oriented Programming` `File Handling` `Data Structures`
+
+---
+
+## 🎓 Education
+
+### B.Tech – Artificial Intelligence and Data Science
+
+**Kongu Engineering College, Erode**
+
+Graduation: 2027
+
+### Higher Secondary Education
+
+**S.F.S. Matriculation Higher Secondary School, Pudukkottai**
+
+Completed: 2023
+
+---
+
+## 📜 Certifications
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Oracle-Java%20Foundation-8DB9F0?style=for-the-badge&logo=oracle&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Oracle-APEX%20Cloud%20Developer%20Professional-E9E8F8?style=for-the-badge&logo=oracle&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/NVIDIA-Generative%20AI%20with%20Diffusion%20Models-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/PGDCA-Computer%20Applications-F5B69E?style=for-the-badge"/>
+
+</div>
+
+- Oracle Java Foundation Certification
+- Oracle APEX Cloud Developer Professional
+- NVIDIA Generative AI with Diffusion Models
+- Post Graduate Diploma in Computer Applications (PGDCA)
+
+---
+
+## 🏆 Achievements
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/3rd%20Prize-Forest%20Fire%20Prediction%20IDEATHON-F5B69E?style=for-the-badge&logo=medal&logoColor=black"/>
+
+</div>
+
+- 🥉 Secured **3rd Prize in Forest Fire Prediction** at IDEATHON.
+
+---
+
+## 🤝 Activities
+
+- National Service Scheme (NSS)
+- Anti-Drug Club
+
+---
+
+## 🎯 Areas of Interest
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Data%20Analyst-8DB9F0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Web%20Development-E9E8F8?style=for-the-badge&logoColor=black"/>
+<img src="https://img.shields.io/badge/Backend%20Development-F5B69E?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🌐 Languages
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Tamil-Native%20Language-8DB9F0?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/English-Communication-E9E8F8?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Hindi-Communication-F5B69E?style=for-the-badge"/>
+
+</div>
 
 ---
 
@@ -103,37 +223,23 @@ Here are selected projects from my public repositories. Open each repository to 
 <div align="center">
 
 <img
-  height="165"
+  width="49%"
   src="https://github-readme-stats.vercel.app/api?username=deepan156&show_icons=true&theme=transparent&hide_border=true&title_color=8DB9F0&icon_color=F5B69E&text_color=E9E8F8&rank_icon=github"
-  alt="Deepan's GitHub statistics"
+  alt="GitHub Statistics"
 />
 
 <img
-  height="165"
+  width="49%"
   src="https://github-readme-stats.vercel.app/api/top-langs/?username=deepan156&layout=compact&theme=transparent&hide_border=true&title_color=8DB9F0&text_color=E9E8F8"
-  alt="Most used languages"
+  alt="Most Used Languages"
 />
 
 <br/><br/>
 
 <img
   width="70%"
-  src="https://streak-stats.demolab.com?user=deepan156&theme=transparent&hide_border=true&ring=8DB9F0&fire=F5B69E&currStreakLabel=8DB9F0&sideLabels=E9E8F8&dates=8DB9F0"
-  alt="GitHub contribution streak"
-/>
-
-</div>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=deepan156&bg_color=0d1117&color=8DB9F0&line=F5B69E&point=E9E8F8&area=true&hide_border=true"
-  alt="GitHub contribution activity graph"
-  width="100%"
+  src="https://streak-stats.demolab.com?user=deepan156&theme=transparent&hide_border=true&ring=8DB9F0&fire=F5B69E&currStreakLabel=8DB9F0"
+  alt="GitHub Streak"
 />
 
 </div>
@@ -144,19 +250,21 @@ Here are selected projects from my public repositories. Open each repository to 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/deepan-v-tech/">
-  <img src="https://img.shields.io/badge/LinkedIn-Deepan%20V-8DB9F0?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn"/>
-</a>
-
-<a href="https://deepan156.github.io/DEEPAN-PROTFOLIO/">
-  <img src="https://img.shields.io/badge/Portfolio-Explore-E9E8F8?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/>
+<a href="mailto:deepan152006@gmail.com">
+<img src="https://img.shields.io/badge/Email-deepan152006%40gmail.com-8DB9F0?style=for-the-badge&logo=gmail&logoColor=black"/>
 </a>
 
 <a href="https://github.com/deepan156">
-  <img src="https://img.shields.io/badge/GitHub-deepan156-F5B69E?style=for-the-badge&logo=github&logoColor=black" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-deepan156-E9E8F8?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
+
+<a href="https://www.linkedin.com/in/deepan-v-tech/">
+<img src="https://img.shields.io/badge/LinkedIn-Deepan%20V-F5B69E?style=for-the-badge&logo=linkedin&logoColor=black"/>
 </a>
 
 <br/><br/>
+
+**📞 Contact:** +91 9344400749
 
 <h3>✨ Learn · Build · Innovate</h3>
 
@@ -167,7 +275,7 @@ Here are selected projects from my public repositories. Open each repository to 
 <img
   src="https://capsule-render.vercel.app/api?type=waving&color=0:8DB9F0,50:E9E8F8,100:F5B69E&height=110&section=footer"
   width="100%"
-  alt="Profile footer"
+  alt="Profile Footer"
 />
 
 </div>
